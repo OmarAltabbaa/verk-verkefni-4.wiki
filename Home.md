@@ -15,5 +15,5 @@
 ![mynd](https://github.com/OmarAltabbaa/verk-verkefni-4/blob/master/arduino%20mynd.jpeg)!
 ![mynd1](https://github.com/OmarAltabbaa/verk-verkefni-4/blob/master/arduino%20mynd2.jpeg)[arduionu mynd]
 ![mynd](https://github.com/OmarAltabbaa/verk-verkefni-4/blob/master/arduino%20mynd1.jpeg)
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![ljós](http://img.youtube.com/vi/llILLREEz8A/0.jpg)](http://www.youtube.com/watch?v=llILLREEz8AE)
 
